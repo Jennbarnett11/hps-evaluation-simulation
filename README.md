@@ -1,10 +1,10 @@
-# Where Does the Chain Break First?
+# From Good Intentions to Real Change: Using Evaluation to Learn What's Working and What to Fix
 
-**Evaluating a new Housing Problem Solving program: a simulation study**
+**A simulation study of evaluating and monitoring a new Housing Problem Solving program**
 
-When a new homelessness program falls short of its goals, the headline number rarely says why. The program's purpose may have drifted, agencies may be rewarded for the wrong things, staff may be stretched too thin, the data may be unreliable, the review process may not act on what it finds, or the program's theory may not hold. Each cause calls for a different fix.
+When a new homelessness program falls short of its goals, the headline number rarely shows where it is falling short. The program's purpose may have drifted, agencies may be rewarded for the wrong things, staff may be stretched too thin, the data may be unreliable, the review process may not act on what it finds, or the program's theory may not hold. Each calls for a different fix.
 
-This study asks whether an evaluation built on the ALEA™ framework, which reads these layers in order and judges outcomes only once delivery is confirmed, can tell the causes apart using the data a Continuum of Care (CoC) actually has in its first two years. It builds a fictional CoC calibrated to public HUD data and to a Housing Problem Solving (HPS) pilot, plants one problem at a time, and checks how often the evaluation names the right one.
+This study asks whether an evaluation built on the ALEA™ framework, which reads these layers in order and judges outcomes only once delivery is confirmed, can locate where the program first breaks down, using the data a Continuum of Care (CoC) actually has in its first two years. It builds a fictional CoC calibrated to public HUD data and to a Housing Problem Solving (HPS) pilot, plants one problem at a time, and checks how often the evaluation names the right one.
 
 All data in this repository are simulated. No real clients, staff, or agencies appear.
 
@@ -24,7 +24,7 @@ Share of 1,000 simulated CoCs per scenario where the evaluation named the plante
 | G | Theory: resolutions for people with prior HMIS history do not last | 94% | 94% |
 | H | Equity: Black clients resolved less often for the same situation | **63%** | **96%** |
 
-- **Headline numbers hide the cause.** Five of the seven broken scenarios show nearly the same Tier 1–2 resolution rate as the one that works (37–40% of closed engagements).
+- **Headline numbers hide where the problem is.** Five of the seven broken scenarios show nearly the same Tier 1–2 resolution rate as the one that works (37–40% of closed engagements).
 - **Reading the layers in order separates them**, about 95% of the time or better. Most misses are chance flags in the checks that compare many groups and agencies.
 - **Equity needs two years.** A real gap is confirmed in 63% of year-one reviews and 96% by year two.
 - **Inflow is directional only.** Estimates of the drop in first-time homelessness are unbiased and their 95% intervals cover 94% of the time, but a 5% drop is detected only 7% of the time (16% for an 11% drop), and a second year barely helps.
@@ -114,7 +114,7 @@ Calibration values come from HUD's public *System Performance Measures* and *Poi
 
 ## Citation
 
-Barnett, J. (2026). *Where does the chain break first? Evaluating a new Housing Problem Solving program: A simulation study* [Computer software]. GitHub. https://github.com/Jennbarnett11/hps-evaluation-simulation
+Barnett, J. (2026). *From good intentions to real change: Using evaluation to learn what's working and what to fix. A simulation study of a Housing Problem Solving program* [Computer software]. GitHub. https://github.com/Jennbarnett11/hps-evaluation-simulation
 
 ## Credits
 

@@ -1,15 +1,17 @@
-# Where does the chain break first? An ALEA™ evaluation of Housing Problem Solving, using simulated data
+# From Good Intentions to Real Change: Using Evaluation to Learn What's Working and What to Fix
+
+## An ALEA™ evaluation of Housing Problem Solving, using simulated data
 
 *Design document. Jenn Barnett, Homelessness Response Lab*
 
 ## 1. Purpose
 
-This project shows how a CoC can evaluate a newly launched Housing Problem Solving (HPS) program and, when outcomes disappoint, work out **why**. The disappointing number is the same each time; the cause is not. It applies two frameworks:
+This project shows how a CoC can evaluate a newly launched Housing Problem Solving (HPS) program and, when outcomes fall short, locate **where** the program first breaks down. The headline number can look the same each time while the breaking point differs. It applies two frameworks:
 
 - **ALEA™** (Apex Learning and Evaluation Architecture), the system-level frame. Its five conditional layers are purpose, incentives, capacity, measurement and governance. A miss can only be attributed to the intervention once every upstream layer holds.
 - **The HPS evaluation sequence**, the program-level frame. Implementation fidelity is read before impact, and the theory of change is questioned only when fidelity holds and outcomes still miss.
 
-Both frames make the same claim at different levels. The project tests whether an analysis built on them can **locate the first break**. It runs on simulated data where the true cause is known.
+Both frames make the same claim at different levels. The project tests whether an analysis built on them can **locate the first break**. It runs on simulated data where the planted problem is known.
 
 **What a reader learns:** the same headline result can come from five different failures, and the evaluation design is what separates them.
 
@@ -57,7 +59,7 @@ Both frames make the same claim at different levels. The project tests whether a
 
 ## 4. Eight simulated worlds
 
-Every world uses the same people, launch and analysis. Only the planted cause changes.
+Every world uses the same people, launch and analysis. Only the planted problem changes.
 
 | World | ALEA layer that breaks first | What is planted | What the analysis should find |
 |---|---|---|---|
