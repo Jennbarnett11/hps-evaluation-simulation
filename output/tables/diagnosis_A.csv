@@ -1,0 +1,15 @@
+layer,indicator,value,expected,holds,reading
+1. Purpose & Reduction,Tier 1-2 resolutions per closed engagement,38%,>= 25%,TRUE,Holds
+1. Purpose & Reduction,Resolutions falling while closures rise (after month 6 vs months 1-6),resolved 36% -> 40% (z = 1.49); closed 84% -> 87% (z = 1.20),not both (z < -2.58 and z > 1.96),TRUE,Holds
+1. Purpose & Reduction,Interviews/documents: is success still defined as resolution?,qualitative,goal unchanged,NA,Needs qualitative / review evidence
+2. Incentive & Metric,Resolved caseload: any agency resolving easier cases than the others?,lowest z = -1.94 (Anchor D),z > -2.58,TRUE,Holds
+2. Incentive & Metric,Equity: any group resolved less than its situation predicts?,"lowest z = -1.10 (Multiracial, -7 pts)",z > -2.58,TRUE,Holds
+3. Feasibility & Capacity,"Fidelity (3 of 4 conditions), lowest agency",87% (Anchor A),>= 80%,TRUE,Holds
+3. Feasibility & Capacity,Fidelity drop since each agency's own baseline (after month 6 vs months 1-6),lowest z = -0.10 (Anchor D),z > -2.58,TRUE,Holds
+3. Feasibility & Capacity,"Each documented condition, lowest",84% (est_path_doc),>= 70%,TRUE,Holds
+4. Measurement Integrity,90-day follow-up recorded for resolutions that are due,59% of 382,>= 50%,TRUE,Holds
+4. Measurement Integrity,Data-quality: required HPS fields complete,89%,>= 70%,TRUE,Holds
+5. Feedback & Governance,Quarterly review: flags left standing with no change assigned,none (0 flags raised),none,TRUE,Holds
+5. Feedback & Governance,Interviews: is the review used to make decisions?,qualitative,yes,NA,Needs qualitative / review evidence
+Theory (Assumption 4),Resolutions still holding at 90 days (where recorded),81%,>= 70%,TRUE,Holds
+Theory (Assumption 4),Prior-HMIS resolutions hold as well as first-contact ones,85% vs 79% (z = 1.04),z > -2.58,TRUE,Holds

@@ -1,0 +1,125 @@
+part,setting,world,year,n,correct_answer,correct_pct,mcse,either_pct,both_flagged_pct,read_as_no_break_pct,most_common_miss
+S1,tier split drawn,A,1,1000,none,82.3,1.2069424178476786,82.3,82.3,82.3,1. Purpose & Reduction
+S1,tier split drawn,A,2,1000,none,78.2,1.3056645817360597,78.2,78.2,78.2,Theory (Assumption 4)
+S1,tier split drawn,B,1,1000,1. Purpose & Reduction,94.8,0.7021111023192843,94.8,94.8,4.7,none
+S1,tier split drawn,B,2,1000,1. Purpose & Reduction,99.1,0.29864694875387576,99.1,99.1,0.7000000000000001,none
+S1,tier split drawn,C,1,1000,2. Incentive & Metric,94.8,0.7021111023192843,94.8,94.8,0.4,1. Purpose & Reduction
+S1,tier split drawn,C,2,1000,2. Incentive & Metric,95.19999999999999,0.6759881655768838,95.19999999999999,95.19999999999999,0,1. Purpose & Reduction
+S1,tier split drawn,D,1,1000,3. Feasibility & Capacity,81.6,1.2253326079069309,81.6,81.6,0,1. Purpose & Reduction
+S1,tier split drawn,D,2,1000,3. Feasibility & Capacity,75.3,1.3637851736985558,75.3,75.3,0,1. Purpose & Reduction
+S1,tier split drawn,E,1,1000,4. Measurement Integrity,85.8,1.1037934589405756,85.8,85.8,0,1. Purpose & Reduction
+S1,tier split drawn,E,2,1000,4. Measurement Integrity,86.1,1.0939789760319893,86.1,86.1,0,1. Purpose & Reduction
+S1,tier split drawn,F,1,1000,5. Feedback & Governance,86.3,1.0873407929439602,86.3,86.3,0,1. Purpose & Reduction
+S1,tier split drawn,F,2,1000,5. Feedback & Governance,86.8,1.0704017937204702,86.8,86.8,0,1. Purpose & Reduction
+S1,tier split drawn,Fc,1,1000,none,81.6,1.2253326079069309,81.6,81.6,81.6,1. Purpose & Reduction
+S1,tier split drawn,Fc,2,1000,none,78.7,1.2947239087929132,78.7,78.7,78.7,Theory (Assumption 4)
+S1,tier split drawn,G,1,1000,Theory (Assumption 4),85.6,1.1102432165971563,85.6,85.6,0.2,1. Purpose & Reduction
+S1,tier split drawn,G,2,1000,Theory (Assumption 4),86.1,1.0939789760319893,86.1,86.1,0,1. Purpose & Reduction
+S1,tier split drawn,H,1,1000,2. Incentive & Metric,59.9,1.549835475139216,59.9,59.9,30.9,none
+S1,tier split drawn,H,2,1000,2. Incentive & Metric,89,0.9894442884771228,89,89,3,1. Purpose & Reduction
+S2,follow-up related to outcome,A,1,1000,none,90.8,0.9139803061335618,90.8,90.8,90.8,2. Incentive & Metric
+S2,follow-up related to outcome,A,2,1000,none,90.9,0.9094998625618366,90.9,90.9,90.9,2. Incentive & Metric
+S2,follow-up related to outcome,B,1,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S2,follow-up related to outcome,B,2,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S2,follow-up related to outcome,C,1,1000,2. Incentive & Metric,99.8,0.14127986409959495,99.8,99.8,0.2,none
+S2,follow-up related to outcome,C,2,1000,2. Incentive & Metric,100,0,100,100,0,-
+S2,follow-up related to outcome,D,1,1000,3. Feasibility & Capacity,95.39999999999999,0.6624499981130654,95.39999999999999,95.39999999999999,0,2. Incentive & Metric
+S2,follow-up related to outcome,D,2,1000,3. Feasibility & Capacity,94.6,0.7147307185227179,94.6,94.6,0,2. Incentive & Metric
+S2,follow-up related to outcome,F,1,1000,5. Feedback & Governance,94.69999999999999,0.7084560677981384,94.69999999999999,94.69999999999999,0,2. Incentive & Metric
+S2,follow-up related to outcome,F,2,1000,5. Feedback & Governance,94.5,0.7209368904418753,94.5,94.5,0,2. Incentive & Metric
+S2,follow-up related to outcome,Fc,1,1000,none,90.5,0.9272270487857868,90.5,90.5,90.5,2. Incentive & Metric
+S2,follow-up related to outcome,Fc,2,1000,none,88.8,0.99727629070383506,88.8,88.8,88.8,Theory (Assumption 4)
+S2,follow-up related to outcome,G,1,1000,Theory (Assumption 4),89.7,0.9612023720320294,89.7,89.7,4.6,none
+S2,follow-up related to outcome,G,2,1000,Theory (Assumption 4),94.3,0.7331507348424336,94.3,94.3,0,2. Incentive & Metric
+S2,follow-up related to outcome,H,1,1000,2. Incentive & Metric,63,1.5267612779999367,63,63,35.6,none
+S2,follow-up related to outcome,H,2,1000,2. Incentive & Metric,95.8,0.6343185319695464,95.8,95.8,3.8,none
+S3,p25,A,1,1000,none,90.4,0.9315793041926167,90.4,90.4,90.4,2. Incentive & Metric
+S3,p25,A,2,1000,none,88.2,1.020176455325254,88.2,88.2,88.2,2. Incentive & Metric
+S3,p25,B,1,1000,1. Purpose & Reduction,99.8,0.14127986409959495,99.8,99.8,0.2,none
+S3,p25,B,2,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S3,p25,C,1,1000,2. Incentive & Metric,90.60000000000001,0.9228434320078351,90.60000000000001,90.60000000000001,8.799999999999999,none
+S3,p25,C,2,1000,2. Incentive & Metric,100,0,100,100,0,-
+S3,p25,D,1,1000,3. Feasibility & Capacity,94.19999999999999,0.7391616873188168,94.19999999999999,94.19999999999999,1.2,2. Incentive & Metric
+S3,p25,D,2,1000,3. Feasibility & Capacity,93.89999999999999,0.7568289106528638,93.89999999999999,93.89999999999999,0,2. Incentive & Metric
+S3,p25,E,1,1000,4. Measurement Integrity,93.60000000000001,0.7739767438366605,93.60000000000001,93.60000000000001,0,2. Incentive & Metric
+S3,p25,E,2,1000,4. Measurement Integrity,93.5,0.7795832219846701,93.5,93.5,0,2. Incentive & Metric
+S3,p25,F,1,1000,5. Feedback & Governance,87.7,1.0386096475577338,87.7,87.7,0.3,3. Feasibility & Capacity
+S3,p25,F,2,1000,5. Feedback & Governance,93.4,0.7851369307324675,93.4,93.4,0,2. Incentive & Metric
+S3,p25,Fc,1,1000,none,86.1,1.0939789760319893,86.1,86.1,86.1,3. Feasibility & Capacity
+S3,p25,Fc,2,1000,none,87.8,1.0349685985574635,87.8,87.8,87.8,2. Incentive & Metric
+S3,p25,G,1,1000,Theory (Assumption 4),89.3,0.9775019181566856,89.3,89.3,4.3,none
+S3,p25,G,2,1000,Theory (Assumption 4),93.5,0.7795832219846701,93.5,93.5,0,2. Incentive & Metric
+S3,p25,H,1,1000,2. Incentive & Metric,31.1,1.4638271755914358,31.1,31.1,65.2,none
+S3,p25,H,2,1000,2. Incentive & Metric,72.6,1.4104041973845654,72.6,72.6,25.900000000000002,none
+S3,p75,A,1,1000,none,87.5,1.0458250331675945,87.5,87.5,87.5,Theory (Assumption 4)
+S3,p75,A,2,1000,none,80.30000000000001,1.2577400367325513,80.30000000000001,80.30000000000001,80.30000000000001,Theory (Assumption 4)
+S3,p75,B,1,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S3,p75,B,2,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S3,p75,C,1,1000,2. Incentive & Metric,100,0,100,100,0,-
+S3,p75,C,2,1000,2. Incentive & Metric,100,0,100,100,0,-
+S3,p75,D,1,1000,3. Feasibility & Capacity,94.19999999999999,0.7391616873188168,94.19999999999999,94.19999999999999,0,2. Incentive & Metric
+S3,p75,D,2,1000,3. Feasibility & Capacity,93.2,0.796090447122687,93.2,93.2,0,2. Incentive & Metric
+S3,p75,E,1,1000,4. Measurement Integrity,93,0.8068457101577722,93,93,0,2. Incentive & Metric
+S3,p75,E,2,1000,4. Measurement Integrity,93.10000000000001,0.8014923580421711,93.10000000000001,93.10000000000001,0,2. Incentive & Metric
+S3,p75,F,1,1000,5. Feedback & Governance,95.19999999999999,0.6759881655768838,95.19999999999999,95.19999999999999,0,2. Incentive & Metric
+S3,p75,F,2,1000,5. Feedback & Governance,94,0.7509993342207438,94,94,0,2. Incentive & Metric
+S3,p75,Fc,1,1000,none,88.3,1.0164201887015036,88.3,88.3,88.3,Theory (Assumption 4)
+S3,p75,Fc,2,1000,none,80.30000000000001,1.2577400367325513,80.30000000000001,80.30000000000001,80.30000000000001,Theory (Assumption 4)
+S3,p75,G,1,1000,Theory (Assumption 4),93,0.8068457101577722,93,93,0,2. Incentive & Metric
+S3,p75,G,2,1000,Theory (Assumption 4),93.10000000000001,0.8014923580421711,93.10000000000001,93.10000000000001,0,2. Incentive & Metric
+S3,p75,H,1,1000,2. Incentive & Metric,94.69999999999999,0.7084560677981384,94.69999999999999,94.69999999999999,5.2,none
+S3,p75,H,2,1000,2. Incentive & Metric,100,0,100,100,0,-
+S4,25%,B,1,1000,1. Purpose & Reduction,3.5999999999999996,0.5891010100144117,3.5999999999999996,3.5999999999999996,88.7,none
+S4,25%,B,2,1000,1. Purpose & Reduction,6.9,0.8014923580421712,6.9,6.9,83,none
+S4,25%,C,1,1000,2. Incentive & Metric,12.3,1.0386096475577338,12.3,12.3,83.89999999999999,none
+S4,25%,C,2,1000,2. Incentive & Metric,26.900000000000002,1.4022802858202064,26.900000000000002,26.900000000000002,69,none
+S4,25%,D,1,1000,3. Feasibility & Capacity,12.6,1.0493998284733994,12.6,12.6,81.3,none
+S4,25%,D,2,1000,3. Feasibility & Capacity,15.8,1.1534123287012323,15.8,15.8,74.2,none
+S4,25%,E,1,1000,4. Measurement Integrity,9.6,0.9315793041926168,9.6,9.6,80.7,none
+S4,25%,E,2,1000,4. Measurement Integrity,3.4000000000000004,0.5730968504537431,3.4000000000000004,3.4000000000000004,85.8,none
+S4,25%,F,1,1000,5. Feedback & Governance,21.7,1.3034991369387245,21.7,21.7,70.8,none
+S4,25%,F,2,1000,5. Feedback & Governance,37.1,1.5276092432294326,37.1,37.1,53.5,none
+S4,25%,G,1,1000,Theory (Assumption 4),30.7,1.458598642533305,30.7,30.7,63.6,none
+S4,25%,G,2,1000,Theory (Assumption 4),66.60000000000001,1.491455664778541,66.60000000000001,66.60000000000001,27.700000000000003,none
+S4,25%,H,1,1000,2. Incentive & Metric,4.3999999999999995,0.6485676526007136,4.3999999999999995,4.3999999999999995,90.9,none
+S4,25%,H,2,1000,2. Incentive & Metric,6.2,0.7626008130076967,6.2,6.2,86.5,none
+S4,50%,B,1,1000,1. Purpose & Reduction,34.699999999999996,1.505293991218991,34.699999999999996,34.699999999999996,60,none
+S4,50%,B,2,1000,1. Purpose & Reduction,71.2,1.4319776534569246,71.2,71.2,25.4,none
+S4,50%,C,1,1000,2. Incentive & Metric,55.300000000000004,1.5722308990730338,55.300000000000004,55.300000000000004,42.8,none
+S4,50%,C,2,1000,2. Incentive & Metric,90.4,0.9315793041926167,90.4,90.4,9.2,none
+S4,50%,D,1,1000,3. Feasibility & Capacity,54.1,1.5758140753274161,54.1,54.1,40.699999999999996,none
+S4,50%,D,2,1000,3. Feasibility & Capacity,86.5,1.0806248192596726,86.5,86.5,7.9,none
+S4,50%,E,1,1000,4. Measurement Integrity,89.60000000000001,0.9653186002558947,89.60000000000001,89.60000000000001,4.7,none
+S4,50%,E,2,1000,4. Measurement Integrity,93.89999999999999,0.7568289106528638,93.89999999999999,93.89999999999999,0.4,2. Incentive & Metric
+S4,50%,F,1,1000,5. Feedback & Governance,56.10000000000001,1.569327881610468,56.10000000000001,56.10000000000001,31.3,none
+S4,50%,F,2,1000,5. Feedback & Governance,76.9,1.332812815064441,76.9,76.9,10.7,none
+S4,50%,G,1,1000,Theory (Assumption 4),69.39999999999999,1.4572714228996602,69.39999999999999,69.39999999999999,24.9,none
+S4,50%,G,2,1000,Theory (Assumption 4),93.5,0.7795832219846701,93.5,93.5,0.8,2. Incentive & Metric
+S4,50%,H,1,1000,2. Incentive & Metric,9.4,0.9228434320078351,9.4,9.4,85.8,none
+S4,50%,H,2,1000,2. Incentive & Metric,25,1.3693063937629153,25,25,69.1,none
+S4,75%,B,1,1000,1. Purpose & Reduction,94.3,0.7331507348424336,94.3,94.3,5.1,none
+S4,75%,B,2,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S4,75%,C,1,1000,2. Incentive & Metric,92.10000000000001,0.8529888627643386,92.10000000000001,92.10000000000001,7.6,none
+S4,75%,C,2,1000,2. Incentive & Metric,99.8,0.14127986409959495,99.8,99.8,0.2,none
+S4,75%,D,1,1000,3. Feasibility & Capacity,92.5,0.8329165624478839,92.5,92.5,3.6999999999999997,2. Incentive & Metric
+S4,75%,D,2,1000,3. Feasibility & Capacity,94.8,0.7021111023192843,94.8,94.8,0,2. Incentive & Metric
+S4,75%,E,1,1000,4. Measurement Integrity,94.3,0.7331507348424336,94.3,94.3,0,2. Incentive & Metric
+S4,75%,E,2,1000,4. Measurement Integrity,94.3,0.7331507348424336,94.3,94.3,0,2. Incentive & Metric
+S4,75%,F,1,1000,5. Feedback & Governance,85.39999999999999,1.1166198995181844,85.39999999999999,85.39999999999999,2.1999999999999997,3. Feasibility & Capacity
+S4,75%,F,2,1000,5. Feedback & Governance,93.30000000000001,0.7906389820898028,93.30000000000001,93.30000000000001,0,2. Incentive & Metric
+S4,75%,G,1,1000,Theory (Assumption 4),90.4,0.9315793041926167,90.4,90.4,3.9,2. Incentive & Metric
+S4,75%,G,2,1000,Theory (Assumption 4),94.3,0.7331507348424336,94.3,94.3,0,2. Incentive & Metric
+S4,75%,H,1,1000,2. Incentive & Metric,29.799999999999997,1.446360950800318,29.799999999999997,29.799999999999997,65.5,none
+S4,75%,H,2,1000,2. Incentive & Metric,71.8,1.4229406171727619,71.8,71.8,25.8,none
+S5,two problems,B+D,1,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S5,two problems,B+D,2,1000,1. Purpose & Reduction,100,0,100,100,0,-
+S5,two problems,C+E,1,1000,2. Incentive & Metric,99.8,0.14127986409959495,100,99.8,0,4. Measurement Integrity
+S5,two problems,C+E,2,1000,2. Incentive & Metric,100,0,100,100,0,-
+S5,two problems,D+E,1,1000,3. Feasibility & Capacity,95.39999999999999,0.6624499981130654,95.39999999999999,95.39999999999999,0,2. Incentive & Metric
+S5,two problems,D+E,2,1000,3. Feasibility & Capacity,94.6,0.7147307185227179,94.6,94.6,0,2. Incentive & Metric
+S5,two problems,D+G,1,1000,3. Feasibility & Capacity,95.39999999999999,0.6624499981130654,95.39999999999999,94.89999999999999,0,2. Incentive & Metric
+S5,two problems,D+G,2,1000,3. Feasibility & Capacity,94.6,0.7147307185227179,94.6,94.6,0,2. Incentive & Metric
+S5,two problems,E+F,1,1000,4. Measurement Integrity,0,0,0,0,0,3. Feasibility & Capacity
+S5,two problems,E+F,2,1000,4. Measurement Integrity,0,0,0,0,0,3. Feasibility & Capacity
+S5,two problems,H+D,1,1000,2. Incentive & Metric,57.8,1.5617810345883958,99.7,57.8,0,3. Feasibility & Capacity
+S5,two problems,H+D,2,1000,2. Incentive & Metric,91.9,0.8627803892068941,99.5,91.9,0,3. Feasibility & Capacity

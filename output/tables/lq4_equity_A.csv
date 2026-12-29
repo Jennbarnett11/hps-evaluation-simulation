@@ -1,0 +1,10 @@
+group,closed,resolved,expected,gap_vs_expected,z,read,dimension
+American Indian/Alaska Native,38,39.5,36.2,3.2,0.41,Too few to read,race
+Black,497,36,37.7,-1.7,-0.77,Within chance,race
+Hispanic/Latina/o,170,44.7,38.7,6,1.6,Within chance,race
+Multiracial,55,32.7,40,-7.3,-1.1,Within chance,race
+Other,21,47.6,39.9,7.7,0.72,Too few to read,race
+White,635,38.6,38.7,-0.1,-0.06,Within chance,race
+Another gender identity,19,36.8,36.9,-0.1,-0.01,Too few to read,gender
+Man,881,40.7,38.4,2.4,1.44,Within chance,gender
+Woman,516,34.3,38.3,-4,-1.88,Within chance,gender

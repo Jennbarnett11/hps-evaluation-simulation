@@ -1,0 +1,21 @@
+quantity,target,simulated,source
+"Front-door contacts, 36 months","about 5,000","5,099","SPM 3 and 5, median CoC"
+"HPS engagements, first year","about 1,600","1,656",Scaled from pilot
+"Prior HMIS history, %",32,31.4,Pilot: 44 of 139
+"Disabling condition, %",76,76.1,Pilot
+"Tier 1, % of closed",about 20,22.6,Pilot case review
+"Tier 2, % of closed",about 17,15.7,Pilot case review
+"Tier 3, % of closed",about 27,23.4,Pilot case review
+"Tier 4, % of closed",about 36,38.3,Pilot case review
+"Tier 4, % of all engagements",higher (about 45),42.6,Pilot: Tier 4 largest overall
+"Positive exits, % of closed",about 60,58.5,Pilot: 12 of 20
+"Mediation used, %",35,34.1,Pilot
+"Temporary housing solution, %",33,36,Pilot
+"Referral, %",18,18.4,Pilot
+"Financial assistance, %",14,13.3,Pilot
+"Landlord negotiation, %",12,11.2,Pilot
+"Returns within 12 months, Tier 1-2 resolutions, %",10.8,14.5,"SPM 2, median comparable CoC"
+"Black, %",36.4,35.4,"2024 PIT, comparable CoCs"
+"Hispanic/Latina/o, %",11.6,12.4,"2024 PIT, comparable CoCs"
+"Women, %",37.4,36.9,"2024 PIT, comparable CoCs"
+"First-time entries per month, before launch",about 68,70,"SPM 5, median CoC (815/yr)"

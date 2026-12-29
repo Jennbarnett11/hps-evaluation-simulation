@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Where does the chain first break? Evaluating a new Housing Problem Solving program: A simulation study"
+version: 1.0.0
+authors:
+  - family-names: Barnett
+    given-names: Jenn
+    affiliation: "University of Northern Colorado; Homelessness Response Lab"
+license: MIT
+repository-code: "https://github.com/Jennbarnett11/hps-evaluation-simulation"
+keywords:
+  - homelessness
+  - housing problem solving
+  - program evaluation
+  - Monte Carlo simulation
+  - implementation fidelity
+  - Continuum of Care
