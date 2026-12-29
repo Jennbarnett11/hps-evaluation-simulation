@@ -1,4 +1,4 @@
-# Diagnostic read. Where does the chain first break?
+# Diagnostic read. Where does the chain break first?
 #
 # ALEA conditional rule (docs/design.md, section 5): read the layers in order.
 # The first layer with an indicator outside its expected range is the FIRST

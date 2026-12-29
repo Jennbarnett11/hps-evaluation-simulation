@@ -31,7 +31,7 @@ Share of 1,000 simulated CoCs per scenario where the evaluation named the plante
 
 ## Stress tests
 
-Six further tests, with the settings and the correct answers written down before running them ([`docs/sensitivity_plan.md`](docs/sensitivity_plan.md)). The diagnostic rule was not changed. Details are in [`docs/design.md`](docs/design.md), section 6.4.
+Six further tests, with the settings and the correct answers written down before running them (see the [stress-test plan](docs/sensitivity_plan.md)). The diagnostic rule was not changed. Details are in the [study design](docs/design.md), section 6.4.
 
 | Test | What happened |
 |---|---|
@@ -45,12 +45,12 @@ Six further tests, with the settings and the correct answers written down before
 
 ## Methods at a glance
 
-- **Simulated CoC.** "Riverbend Two-County CoC," sized at the median of HUD's "other urban / smaller city" CoCs (about 815 people homeless for the first time each year). Demographics come from the 2024 Point-in-Time count and returns from System Performance Measure 2. HPS practice (tier split, strategies, exits) comes from a 139-person pilot. Every setting is labeled grounded or assumed in [`docs/assumptions.md`](docs/assumptions.md).
+- **Simulated CoC.** "Riverbend Two-County CoC," sized at the median of HUD's "other urban / smaller city" CoCs (about 815 people homeless for the first time each year). Demographics come from the 2024 Point-in-Time count and returns from System Performance Measure 2. HPS practice (tier split, strategies, exits) comes from a 139-person pilot. Every setting is labeled grounded or assumed in the [list of assumptions](docs/assumptions.md).
 - **Fit check.** 500 simulated CoCs; all 19 calibration targets fall inside the middle 95% of simulated values.
 - **Learning questions.** Fidelity (multilevel logistic models, funnel limits, each unit against its own baseline); which situations HPS resolves (multinomial models); whether resolutions last (Kaplan-Meier and Cox with censoring at the review date, inverse-probability weighting for missed follow-up); equity (observed vs. expected given situation, Oaxaca-Blinder-style decomposition); inflow (interrupted time series with seasonality, with and without a comparison CoC); and the quarterly review record (finding, change, re-measure).
 - **Diagnostic rule.** 12 indicators a CoC can pull from its own HMIS, plus two qualitative checks, read layer by layer. The first layer outside its expected range is the first break; findings further down are held until it is resolved. The theory is questioned only when every layer holds.
 - **Monte Carlo.** Planned with ADEMP (Morris et al., 2019). Eleven conditions × 1,000 replications, each read at month 12 and month 24 on the same simulated CoC.
-- **Rules refined during development.** Two rules were settled after early results and before the full run: the purpose check requires resolutions to fall *and* closures to rise, and a capacity slip that the review flagged and left standing is read as a governance break. See [`docs/design.md`](docs/design.md), section 6.7.
+- **Rules refined during development.** Two rules were settled after early results and before the full run: the purpose check requires resolutions to fall *and* closures to rise, and a capacity slip that the review flagged and left standing is read as a governance break. See the [study design](docs/design.md), section 6.7.
 
 ## Figures
 
@@ -114,7 +114,7 @@ Calibration values come from HUD's public *System Performance Measures* and *Poi
 
 ## Citation
 
-Barnett, J. (2026). *Where does the chain first break? Evaluating a new Housing Problem Solving program: A simulation study* [Computer software]. GitHub. https://github.com/Jennbarnett11/hps-evaluation-simulation
+Barnett, J. (2026). *Where does the chain break first? Evaluating a new Housing Problem Solving program: A simulation study* [Computer software]. GitHub. https://github.com/Jennbarnett11/hps-evaluation-simulation
 
 ## Credits
 
@@ -126,4 +126,4 @@ I used Claude (Anthropic) as a thought partner. The research questions, framewor
 
 ## License
 
-Code: MIT (see `LICENSE`). Documentation and written content: CC BY-NC 4.0.
+Code: MIT (see the [license](LICENSE)). Documentation and written content: CC BY-NC 4.0.

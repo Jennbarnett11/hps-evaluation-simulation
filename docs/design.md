@@ -1,4 +1,4 @@
-# Where does the chain first break? An ALEA™ evaluation of Housing Problem Solving, using simulated data
+# Where does the chain break first? An ALEA™ evaluation of Housing Problem Solving, using simulated data
 
 *Design document. Jenn Barnett, Homelessness Response Lab*
 
