@@ -1,4 +1,4 @@
-# Where Does the Chain First Break?
+# Where Does the Chain Break First?
 
 **Evaluating a new Housing Problem Solving program: a simulation study**
 
