@@ -3,6 +3,8 @@ message: "If you use this work, please cite it as below."
 type: software
 title: "From good intentions to real change: Using evaluation to learn what's working and what to fix. A simulation study of a Housing Problem Solving program"
 version: 1.0.0
+doi: 10.5281/zenodo.25735620
+date-released: 2026-12-29
 authors:
   - family-names: Barnett
     given-names: Jenn

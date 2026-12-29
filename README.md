@@ -2,6 +2,8 @@
 
 **A simulation study of evaluating and monitoring a new Housing Problem Solving program**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25735620.svg)](https://doi.org/10.5281/zenodo.25735620)
+
 When a new homelessness program falls short of its goals, the headline number rarely shows where it is falling short. The program's purpose may have drifted, agencies may be rewarded for the wrong things, staff may be stretched too thin, the data may be unreliable, the review process may not act on what it finds, or the program's theory may not hold. Each calls for a different fix.
 
 This study asks whether an evaluation built on the ALEA™ framework, which reads these layers in order and judges outcomes only once delivery is confirmed, can locate where the program first breaks down, using the data a Continuum of Care (CoC) actually has in its first two years. It builds a fictional CoC calibrated to public HUD data and to a Housing Problem Solving (HPS) pilot, plants one problem at a time, and checks how often the evaluation names the right one.
@@ -114,7 +116,7 @@ Calibration values come from HUD's public *System Performance Measures* and *Poi
 
 ## Citation
 
-Barnett, J. (2026). *From good intentions to real change: Using evaluation to learn what's working and what to fix. A simulation study of a Housing Problem Solving program* [Computer software]. GitHub. https://github.com/Jennbarnett11/hps-evaluation-simulation
+Barnett, J. (2026). *From good intentions to real change: Using evaluation to learn what's working and what to fix. A simulation study of a Housing Problem Solving program* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25735620
 
 ## Credits
 
